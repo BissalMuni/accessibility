@@ -1,0 +1,10 @@
+# 생성·일회용 출력물 (커밋하지 않음)
+**/current.txt
+**/current.html
+soundbox/english.txt
+soundbox/cache/
+textbox/archive/
+
+# Python
+__pycache__/
+*.pyc
