@@ -5,6 +5,9 @@ soundbox/english.txt
 soundbox/cache/
 textbox/archive/
 
+# 음성 파일
+*.mp3
+
 # Python
 __pycache__/
 *.pyc
